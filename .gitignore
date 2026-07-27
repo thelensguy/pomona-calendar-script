@@ -1,0 +1,14 @@
+# clasp (Google Apps Script CLI) — contains your real scriptId, not for public repos
+.clasp.json
+.clasprc.json
+
+# OS junk
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Env/secrets, just in case
+.env
+.env.*
